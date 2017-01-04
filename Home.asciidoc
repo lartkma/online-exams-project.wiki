@@ -1,0 +1,3 @@
+Welcome to the online-exams-project wiki!
+
+This is an link:example[example of a link]
